@@ -569,7 +569,10 @@ private fun AuthPanel(
                         Box(
                             modifier = Modifier
                                 .clip(RoundedCornerShape(999.dp))
-                                .background(if (active) AccentGradient else Color.Transparent)
+                                .then(
+                                    if (active) Modifier.background(AccentGradient)
+                                    else Modifier.background(Color.Transparent)
+                                )
                                 .clickable {
                                     isSignUp = tabVal
                                     onClearFeedback()
