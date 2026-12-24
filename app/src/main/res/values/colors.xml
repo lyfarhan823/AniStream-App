@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#FFFFFF</color>
+    <color name="anistream_bg">#040508</color>
+    <color name="anistream_accent">#FF003C</color>
+</resources>
